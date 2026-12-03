@@ -3,7 +3,7 @@ Pauses the in-game time and weather when all players leave the server, then cont
 ### Need a server?
 Looking to play Minecraft with your pals but self-hosting is too puzzling? Fret not, [RealisticNode](https://realisticnode.com/) provides pre-configured servers so you can focus on playing and less on set up.
 
-Click the image below to enjoy a 10% discount on your first month oruse code POONXAL on check out with [RealisticNode](https://realisticnode.com/).
+Click the image below to enjoy a 10% discount on your first month or use code POONXAL on check out with [RealisticNode](https://realisticnode.com/).
 
 <img width="800" height="133" alt="Promotional banner that displays code POONXAL for 10% off the first month of a server when hosting with RealisticNode" src="https://github.com/user-attachments/assets/a0a8bd65-e3d8-4010-a444-ad1d3ad96f2e" />
 
